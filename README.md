@@ -37,7 +37,7 @@ Section: __1A____
 
 ## Photo Credits
 List the source of each photo here (e.g. Unsplash / Pexels / own photo).
-##screenshots
+## Website Screenshots
 Screenshot 2026-12-05 094941.png
 Screenshot 2026-12-05 094956.png
 Screenshot 2026-12-05 095011.png
