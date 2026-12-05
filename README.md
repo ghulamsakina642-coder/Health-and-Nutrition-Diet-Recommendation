@@ -44,3 +44,6 @@ Screenshot 2026-12-05 095011.png
 Screenshot 2026-12-05 095025.png
 Screenshot 2026-12-05 095100.png
 Screenshot 2026-12-05 095139.png
+## Instructor name 
+Maham Saleem
+
