@@ -29,11 +29,11 @@ README.md
 HTML5, CSS3 (Flexbox, Grid, media queries)
 
 ## Group Members
-- Member 1 Name - Roll No.
-- Member 2 Name - Roll No.
-- Member 3 Name - Roll No.
+- Member 1 Ghulam Sakina - 26f_0518
+- Member 2 Abiha Noor - 26f_0500.
+- Member 3 Humaira Bilal - 26F_0509.
 
-Section: ______
+Section: __1A____
 
 ## Photo Credits
 List the source of each photo here (e.g. Unsplash / Pexels / own photo).
